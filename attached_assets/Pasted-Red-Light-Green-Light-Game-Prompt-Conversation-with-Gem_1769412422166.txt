@@ -1,0 +1,87 @@
+Red Light Green Light Game Prompt
+Conversation with Gemini
+Red light green light game prompt dena replit se app banana h smja to prompt dena
+
+Replit par "Red Light, Green Light" game banana kafi mazedar project ho sakta hai. Isse aap HTML, CSS aur JavaScript ki basics seekh jayenge.
+
+Niche ek structured prompt diya gaya hai jise aap Replit ke AI Agent ya Ghostwriter me paste kar sakte hain.
+
+Replit AI ke liye Prompt
+Prompt: "Mujhe ek 'Red Light, Green Light' game banana hai HTML, CSS aur JavaScript ka use karke.
+
+Game Features:
+
+Ek Visual Indicator hona chahiye jo 'RED' aur 'GREEN' light show kare.
+
+Ek 'Step' button hona chahiye player ke liye.
+
+Rules: Agar player 'Green' light par click karta hai, toh uske points badhne chahiye. Agar 'Red' light par click karta hai, toh game over ho jana chahiye.
+
+Ek Timer aur High Score system bhi add karo.
+
+Design ko thoda 'Squid Game' jaisa theme do (Pink aur Black colors ka use karke).
+
+Code ko separate files (index.html, style.css, script.js) me likho."
+
+Is Game ko Replit par kaise banaye (Steps):
+Replit Open Kare: Apne browser me Replit par jaye aur "Create Repl" par click kare.
+
+Template Select Kare: "HTML, CSS, JS" wala template chune.
+
+AI Agent ka Use Kare: * Agar aapke paas Replit Agent ka access hai, toh upar wala prompt seedha chat box me dal de.
+
+Agar nahi hai, toh manually 3 files banaye:
+
+index.html: Game ka structure (Buttons aur Display).
+
+style.css: Game ka look (Red/Green lights aur animations).
+
+script.js: Game ka logic (Randomly light change karna aur score calculate karna).
+
+JavaScript Logic jo use hoga:
+Aapka logic kuch is tarah ka dikhega:
+
+Math.random() ka use karke light ko random intervals par change karna.
+
+Ek score variable jo har sahi click par update ho.
+
+Ek isGreen boolean variable jo check karega ki click karne par light green thi ya nahi.
+
+Kya aap chahte hain ki main aapko iska basic starter code (HTML/CSS/JS) yahi par likh kar de du taaki aap seedha copy-paste kar sakein?
+
+English me likh
+
+Sure! Here is a professional and detailed prompt you can use in Replit Agent (or any AI tool) to build the "Red Light, Green Light" game.
+
+I have designed this prompt to ensure the AI gives you a complete, playable, and stylish game.
+
+The Prompt for Replit AI
+"Create a 'Red Light, Green Light' web-based game using HTML, CSS, and JavaScript.
+
+Core Gameplay:
+
+The Light Mechanic: The game should randomly switch between 'GREEN' and 'RED'. Green should last for 2-4 seconds, and Red should last for 1-3 seconds.
+
+Player Interaction: Add a 'MOVE' button.
+
+If the player clicks 'MOVE' during Green Light, they earn points and progress toward a finish line.
+
+If the player clicks 'MOVE' during Red Light, they lose immediately (Game Over).
+
+Win Condition: A progress bar should show how close the player is to the finish line. Reaching 100% means they win.
+
+Visuals & UI:
+
+Use a dark, modern theme (inspired by Squid Game: Black, Pink, and Mint Green colors).
+
+Add a large circular 'Light' indicator that physically glows Green or Red.
+
+Include a 'Start Game' screen and a 'Game Over/You Win' overlay with a 'Play Again' button.
+
+Technical Requirements:
+
+Keep HTML, CSS, and JavaScript in separate files.
+
+Make the UI responsive so it works on both mobile and desktop.
+
+Add a 'High Score' feature using LocalStorage."
